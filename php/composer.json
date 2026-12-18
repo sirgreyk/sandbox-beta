@@ -1,0 +1,11 @@
+{
+    "name": "sirgreyk/sandbox-router",
+    "description": "A toy PHP router",
+    "type": "project",
+    "require": {
+        "php": ">=8.2"
+    },
+    "autoload": {
+        "psr-4": { "Sandbox\\": "src/" }
+    }
+}
