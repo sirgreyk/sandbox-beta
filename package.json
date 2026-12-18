@@ -1,0 +1,12 @@
+{
+  "name": "sandbox-beta",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "start": "node fizzbuzz.js",
+    "test": "jest"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0"
+  }
+}
