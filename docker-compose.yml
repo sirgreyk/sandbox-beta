@@ -1,0 +1,11 @@
+services:
+  app:
+    build: .
+    command: ["node", "fizzbuzz.js", "30"]
+
+  web:
+    image: nginx:1.27-alpine
+    ports:
+      - "8080:80"
+    volumes:
+      - ./public:/usr/share/nginx/html:ro
